@@ -97,7 +97,7 @@ YMH219-NotepadApp/
 `NotDeposu` koleksiyonu ve dosya işlemlerini, `AnaForm` ise yalnızca kullanıcı etkileşimini yönetir.
 Form hiçbir zaman doğrudan dosyaya yazmaz.
 
-## Bilinen Sınırlamalar / Geliştirme Notları
+## Bilinen Sınırlamalar / Geliştirme Fikirlerim
 
 - Uygulama her açılışta varsayılan dosyayı yükler; "Aç" ile açılan son dosya hatırlanmaz.
 - Tüm notlar tek bir JSON dosyasında tutulur; çok büyük not sayılarında her kayıtta dosyanın
