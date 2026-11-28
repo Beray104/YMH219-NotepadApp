@@ -7,7 +7,7 @@ namespace NotepadApp
     {
         private const string TumKategoriler = "(Tüm kategoriler)";
 
-        private readonly NotDeposu _depo = new();
+        private readonly NotDeposu _depo;
 
         /// <summary>Düzenleyicide açık olan not. null ise henüz kaydedilmemiş yeni bir not yazılıyordur.</summary>
         private Not? _seciliNot;
@@ -18,9 +18,12 @@ namespace NotepadApp
         /// <summary>Kontroller koddan doldurulurken olayların tetiklenmesini engeller.</summary>
         private bool _arayuzGuncelleniyor;
 
-        public AnaForm()
+        public AnaForm() : this(null) { }
+
+        public AnaForm(string? dosyaYolu)
         {
             InitializeComponent();
+            _depo = new NotDeposu(dosyaYolu);
         }
 
         // ------------------------------------------------------------------
@@ -223,7 +226,9 @@ namespace NotepadApp
             }
 
             _seciliNot = yeniSecim;
-            ListeyiYenile(yeniSecim);
+            // Kaydetme sırasında liste yenilenmiş olabilir; seçimi tekrar kullanıcının tıkladığı nota getir.
+            if (notlarListBox.SelectedItem != yeniSecim)
+                ListeyiYenile(yeniSecim);
             EditoruDoldur(yeniSecim);
         }
 
