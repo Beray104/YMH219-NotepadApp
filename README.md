@@ -6,7 +6,7 @@ açıldığında otomatik olarak geri yüklenir. Uygulama kapatılıp açılsa b
 
 > YMH 219 — Nesne Tabanlı Programlama · Ek Uygulama Ödevi (File I/O + Serialization)
 
-**Öğrenci:** AD SOYAD — **Öğrenci No:** NUMARA
+**Öğrenci:** Beray Akar — **Öğrenci No:** 250541019
 
 ## Kullanılan Teknolojiler
 
